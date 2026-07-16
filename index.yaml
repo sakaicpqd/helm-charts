@@ -3,12 +3,12 @@ entries:
   nginx:
   - apiVersion: v2
     appVersion: 1.31.2
-    created: "2026-07-15T19:47:39.625975629-03:00"
+    created: "2026-07-16T18:30:28.194024435-03:00"
     description: Um helm chart para deploy de kubernetes
-    digest: a4f3a42c75d50fc5633decbbc050850bf57950deb683153de7f0a501eb62eecd
+    digest: 46e655da7ed825e5eecb0d7294b743d52c56e45fd65736f0cc569730ef29bbaa
     name: nginx
     type: application
     urls:
     - nginx-0.1.0.tgz
     version: 0.1.0
-generated: "2026-07-15T19:47:39.62571338-03:00"
+generated: "2026-07-16T18:30:28.193786681-03:00"
